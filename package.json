@@ -1,0 +1,20 @@
+{
+  "name": "edu-scrape-bots",
+  "version": "2.0.0",
+  "description": "Aggressive 24/7 educational lead generation — TikTok 70% | YouTube 20% | Instagram 10%",
+  "scripts": {
+    "start": "node runner.js",
+    "export": "node export_desktop.js",
+    "tiktok": "node scrape_tiktok.js",
+    "yt": "node scrape_yt.js",
+    "ig": "node scrape_ig.js"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.58.2",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "sqlite3": "^5.1.7"
+  }
+}
